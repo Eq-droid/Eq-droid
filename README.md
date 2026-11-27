@@ -6,6 +6,6 @@ I focus mainly focus on the blue team (Defense against the dark "cyberthreats" a
 Private information should stay that way, away from malicious actors. My projects throughout university 
 directly supports my way of want of being on the blue team.
 
-I am particularly proud of my final year thesis project {Insert name} 
+I am particularly proud of my final year thesis project 
 
 
